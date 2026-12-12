@@ -3,6 +3,7 @@
 Dự án xe đua dò line tốc độ cao 16 cảm biến sử dụng vi điều khiển ESP32, động cơ GA25-370 12V 1360RPM có Encoder hồi tiếp, kiến trúc Dual-Core FreeRTOS kết hợp giao diện điều khiển không dây **Web Bluetooth (Web BLE)** trên GitHub Pages.
 
 ---
+![Uploading image.png…]()
 
 ## ⚡ TÍNH NĂNG NỔI BẬT
 
